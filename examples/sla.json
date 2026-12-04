@@ -1,0 +1,3 @@
+{"name": "Example metro link A-B", "provider": "example-network", "customer": "example-customer",
+ "window_s": 60, "min_pairs_per_s": 100, "min_fidelity": 0.85, "confidence": 0.95,
+ "availability": 0.9, "credit_per_breach_pct": 2.5}
