@@ -18,3 +18,9 @@ NOT COMPLIANT, service credit 5.0%
 ```
 
 Fidelity to the Bell state is estimated from Z, X and Y correlation counts, F = (1 + XX - YY + ZZ) / 4, and judged on a Hoeffding lower confidence bound, so a window cannot pass on a lucky small sample. The log is one CSV row per window: `window_start,pairs,zz_same,zz_diff,xx_same,xx_diff,yy_same,yy_diff`. Example data is fictional. MIT licensed, no dependencies.
+
+## Tests
+
+```bash
+python3 -m unittest discover -s tests
+```
